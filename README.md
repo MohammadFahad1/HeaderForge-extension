@@ -108,7 +108,7 @@ HeaderForge was built to fix exactly that. It's **100% free**, **open source**, 
 
 1. **Download** this repository as a ZIP or clone it:
    ```bash
-   git clone https://github.com/yourusername/headerforge.git
+   git clone https://github.com/MohammadFahad1/HeaderForge-extension.git
    ```
 
 2. Open Chrome and navigate to:
@@ -216,7 +216,7 @@ Here are things we'd love the community to help build:
 # 1. Fork this repository
 
 # 2. Clone your fork
-git clone https://github.com/YOUR_USERNAME/headerforge.git
+git clone https://github.com/MohammadFahad1/HeaderForge-extension.git
 
 # 3. Create a feature branch
 git checkout -b feature/your-feature-name
