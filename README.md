@@ -254,21 +254,6 @@ This project is licensed under the **MIT License** — free to use, modify, and 
 
 ---
 
-## 💙 Support the Project
-
-HeaderForge is free and will always remain free. If it saves you time and makes your development workflow smoother, consider supporting the developer with a small donation. Every contribution — no matter how small — keeps the project alive and motivates further development.
-
-### 💸 Donate via Mobile Banking (Bangladesh)
-
-| Method | Number |
-|--------|--------|
-| 📱 **bKash** | `01793006019` |
-| 🚀 **Rocket** | `01793006019` |
-
-> Send to **Personal** account. Any amount is deeply appreciated! 🙏
-
----
-
 ## 🌟 Show Your Support
 
 If HeaderForge has helped you, please consider:
